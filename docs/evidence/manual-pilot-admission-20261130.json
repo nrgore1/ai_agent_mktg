@@ -1,0 +1,339 @@
+{
+  "id": "liqmint-manual-admission-template-20261130",
+  "company": "Vireoka LLC",
+  "product_id": 2,
+  "task_id": "phase1:f1465b6489cd5c8f88a827e71d42a533",
+  "artifact_type": "prepared_template_not_customer_evidence",
+  "admission_authorized": false,
+  "customer": null,
+  "internal_model": {
+    "price_usd": 25000,
+    "workflow_cap": 1,
+    "case_cap": 5,
+    "duration_business_days": 10,
+    "status": "historical_internal_planning_only_not_quote"
+  },
+  "gates": [
+    {
+      "id": "organization",
+      "role": "CEO",
+      "requirement": "Name one external organization, sponsor and decision maker; verify authority and source date.",
+      "status": "unverified",
+      "owner": null,
+      "source": null,
+      "reviewed_at": null,
+      "decision": null
+    },
+    {
+      "id": "workflow",
+      "role": "COO",
+      "requirement": "Name one workflow, intended decision and explicit exclusions; no customer delivery until accepted.",
+      "status": "unverified",
+      "owner": null,
+      "source": null,
+      "reviewed_at": null,
+      "decision": null
+    },
+    {
+      "id": "inputs",
+      "role": "COO",
+      "requirement": "Inventory at most five authorized redacted cases with provenance, dates, rights and missing/stale labels. Exclude credentials, wallet keys and unnecessary personal data.",
+      "status": "unverified",
+      "owner": null,
+      "source": null,
+      "reviewed_at": null,
+      "decision": null
+    },
+    {
+      "id": "handling",
+      "role": "COO",
+      "requirement": "Record qualified privacy owner, approved transfer/storage/access/retention/deletion and recovery boundaries; no compliance assertion from this checklist.",
+      "status": "unverified",
+      "owner": null,
+      "source": null,
+      "reviewed_at": null,
+      "decision": null
+    },
+    {
+      "id": "capacity",
+      "role": "COO",
+      "requirement": "Confirm named founder/analyst, independent QA reviewer, privacy and support coverage with availability and qualification evidence.",
+      "status": "unverified",
+      "owner": null,
+      "source": null,
+      "reviewed_at": null,
+      "decision": null
+    },
+    {
+      "id": "costs",
+      "role": "CFO",
+      "requirement": "Record customer-specific labor, QA, privacy, support, fair overhead, fees, refunds, partner costs and contingency; distinguish actual evidence from estimates and stress the operating-margin policy.",
+      "status": "unverified",
+      "owner": null,
+      "source": null,
+      "reviewed_at": null,
+      "decision": null
+    },
+    {
+      "id": "terms",
+      "role": "CEO",
+      "requirement": "Bind exact customer-specific scope, deliverables, terms, commercial decision and President approval to the reviewed version; internal model is not a quote or contract.",
+      "status": "unverified",
+      "owner": null,
+      "source": null,
+      "reviewed_at": null,
+      "decision": null
+    },
+    {
+      "id": "schedule",
+      "role": "COO",
+      "requirement": "Confirm a realistic start/end window after admission, named capacity and dependencies; ten business days is an internal model, not an accepted promise.",
+      "status": "unverified",
+      "owner": null,
+      "source": null,
+      "reviewed_at": null,
+      "decision": null
+    },
+    {
+      "id": "quality",
+      "role": "CTO",
+      "requirement": "Prepare provenance/missing/stale checks, independent QA review, correction loop and customer acceptance criteria; manual review does not establish software or SMDP capability.",
+      "status": "unverified",
+      "owner": null,
+      "source": null,
+      "reviewed_at": null,
+      "decision": null
+    },
+    {
+      "id": "support",
+      "role": "COO",
+      "requirement": "Confirm contact, response expectations, escalation owner, stop conditions and handover; do not invent a support SLA.",
+      "status": "unverified",
+      "owner": null,
+      "source": null,
+      "reviewed_at": null,
+      "decision": null
+    },
+    {
+      "id": "payment",
+      "role": "CTO",
+      "requirement": "Link separate live-mode processor proof for aios:product:2 and paid_pilot, unique organization, complete window, refund/dispute review and deduplication; exclude product-1, internal and synthetic payments.",
+      "status": "unverified",
+      "owner": null,
+      "source": null,
+      "reviewed_at": null,
+      "decision": null
+    },
+    {
+      "id": "final_admission",
+      "role": "CEO",
+      "requirement": "Record customer acceptance, current prerequisite outcomes and exact authorization; preparation alone permits no delivery, charge, contract or funds movement.",
+      "status": "unverified",
+      "owner": null,
+      "source": null,
+      "reviewed_at": null,
+      "decision": null
+    }
+  ],
+  "source_tasks": [
+    {
+      "id": "phase1:f1465b6489cd5c8f88a827e71d42a533",
+      "product_id": 2,
+      "title": "Verify LiqMint manual evidence pilot admission and delivery capacity",
+      "status": "pending",
+      "acceptance": "Accept the narrowly scoped manual Evidence Sprint admission process: one named organization/workflow, up to five authorized redacted cases, accepted handling and exact customer-specific scope/terms/commercial approval, qualified named founder/analyst/independent QA/privacy/support coverage, current cost evidence and a realistic delivery window. Maintain source dates, missing/stale labels, customer acceptance and QA templates. Preserve the approved internal $25K model as planning evidence, not a customer quote. This admission task cannot approve a quote, contract, charge or software/SMDP capability. Four hours is preparation estimate only; named delivery capacity remains unverified until sourced. Processor/customer attribution is separately gated by the Phase 1 payment-proof task.",
+      "dependencies": [
+        "phase1:c2bac9de0c185fca86f1994c2be384d9",
+        "e32d1633215b5b38b7162667797f9724",
+        "9611bbaf5a4b526a9f2d82439655f645",
+        "8c6dbe12d4525d4e919a7f2dea09ff11"
+      ],
+      "updated_at": "2026-11-29T12:56:50.001082+00:00",
+      "phase1_schedule": {
+        "acceptance": "Accept the narrowly scoped manual Evidence Sprint admission process: one named organization/workflow, up to five authorized redacted cases, accepted handling and exact customer-specific scope/terms/commercial approval, qualified named founder/analyst/independent QA/privacy/support coverage, current cost evidence and a realistic delivery window. Maintain source dates, missing/stale labels, customer acceptance and QA templates. Preserve the approved internal $25K model as planning evidence, not a customer quote. This admission task cannot approve a quote, contract, charge or software/SMDP capability. Four hours is preparation estimate only; named delivery capacity remains unverified until sourced. Processor/customer attribution is separately gated by the Phase 1 payment-proof task.",
+        "blocker_ids": [
+          "phase1:c2bac9de0c185fca86f1994c2be384d9",
+          "e32d1633215b5b38b7162667797f9724",
+          "9611bbaf5a4b526a9f2d82439655f645",
+          "8c6dbe12d4525d4e919a7f2dea09ff11"
+        ],
+        "due_date": "2026-12-09",
+        "human_assignee": "vireoka.coo",
+        "next_action": "By December 3 lock the manual scope brief; by December 7 assemble readiness, cost and named-capacity evidence; by December 9 complete the exact customer-specific terms/approval and final admission review. Missing authorizations, inputs or safety evidence remain explicit blockers; no customer delivery starts from a preparation-only packet.",
+        "owner_status": "role_account_capacity_unverified",
+        "plan_id": "phase1:2026-12-03:weddingos-liqmint-institutional",
+        "priority": 0,
+        "rev_tasks": [
+          "REV-03",
+          "REV-07",
+          "REV-09",
+          "REV-10",
+          "REV-13"
+        ],
+        "role": "COO",
+        "source": "User instruction on 2026-11-29: proceed to the CEO step for WeddingOS and LiqMint Institutional and turn the agreed Phase 1 goals into prioritized tasks with owners, deadlines and readiness blockers in the existing dashboards. Source records: work/ceo-phase1/live-before.json; canonical execution.py and operating_plan.py; outputs/vireoka/liqmint-pilot-75-design.txt; outputs/vireoka/portfolio-payments-live-2026-11-29.txt. This is internal planning authorization only; preserve exact-action approvals and all prior evidence.",
+        "updated_at": "2026-11-29T12:56:50.001082+00:00",
+        "version": 1
+      }
+    },
+    {
+      "id": "phase1:c2bac9de0c185fca86f1994c2be384d9",
+      "product_id": 2,
+      "title": "Define the LiqMint Institutional Phase 1 paid pilot offer",
+      "status": "pending",
+      "acceptance": "Prepare one current founder decision brief identifying an institutional treasury, finance or risk sponsor, the problem, one bounded manual stablecoin review-process evidence sprint, scope/exclusions, first-value acceptance, proposed price/terms and their approval status, delivery/support owner and current cost/readiness constraints. Obtain the founder scope decision and retain links to existing pricing/claims/governance tasks. The plan goal is not a customer quote, price change, launch approval or staffing evidence; commercial and missing readiness inputs stay explicitly unapproved or Unknown.",
+      "dependencies": [],
+      "updated_at": "2026-11-29T12:56:50.001082+00:00",
+      "phase1_schedule": {
+        "acceptance": "Prepare one current founder decision brief identifying an institutional treasury, finance or risk sponsor, the problem, one bounded manual stablecoin review-process evidence sprint, scope/exclusions, first-value acceptance, proposed price/terms and their approval status, delivery/support owner and current cost/readiness constraints. Obtain the founder scope decision and retain links to existing pricing/claims/governance tasks. The plan goal is not a customer quote, price change, launch approval or staffing evidence; commercial and missing readiness inputs stay explicitly unapproved or Unknown.",
+        "blocker_ids": [],
+        "due_date": "2026-12-03",
+        "human_assignee": "vireoka.ceo",
+        "next_action": "By December 3 prepare the one-page offer/scope and unresolved founder decision queue, then link it to readiness, cost and payment-proof tasks. Preserve prior approved planning/creative decisions without recreating or extending them.",
+        "owner_status": "role_account_capacity_unverified",
+        "plan_id": "phase1:2026-12-03:weddingos-liqmint-institutional",
+        "priority": 0,
+        "rev_tasks": [
+          "REV-02",
+          "REV-06",
+          "REV-07",
+          "REV-13"
+        ],
+        "role": "CEO",
+        "source": "User instruction on 2026-11-29: proceed to the CEO step for WeddingOS and LiqMint Institutional and turn the agreed Phase 1 goals into prioritized tasks with owners, deadlines and readiness blockers in the existing dashboards. Source records: work/ceo-phase1/live-before.json; canonical execution.py and operating_plan.py; outputs/vireoka/liqmint-pilot-75-design.txt; outputs/vireoka/portfolio-payments-live-2026-11-29.txt. This is internal planning authorization only; preserve exact-action approvals and all prior evidence.",
+        "updated_at": "2026-11-29T12:56:50.001082+00:00",
+        "version": 1
+      }
+    },
+    {
+      "id": "phase1:d99d9e6282da55b29b090338f3743416",
+      "product_id": 2,
+      "title": "Verify LiqMint Institutional paid pilot payments and organization attribution",
+      "status": "pending",
+      "acceptance": "Validate the existing shared LiqMint read-only payment source for canonical aios:product:2 and commercial_type paid_pilot with unique institutional organization mapping, live-mode/product/motion attribution, full source-window coverage, refund/dispute checks and cross-account/charge deduplication. Keep Individual product-1 payments, self-service subscriptions and recognized revenue separate. Empty previously verified processor windows do not establish lifetime customers or actual Phase 1 success. Isolated tests do not write fake production payments; unclassified, missing or stale cohort evidence stays Unknown. Four hours is planning estimate only.",
+      "dependencies": [
+        "phase1:c2bac9de0c185fca86f1994c2be384d9",
+        "phase1:f1465b6489cd5c8f88a827e71d42a533",
+        "8c6dbe12d4525d4e919a7f2dea09ff11"
+      ],
+      "updated_at": "2026-11-29T12:56:50.001082+00:00",
+      "phase1_schedule": {
+        "acceptance": "Validate the existing shared LiqMint read-only payment source for canonical aios:product:2 and commercial_type paid_pilot with unique institutional organization mapping, live-mode/product/motion attribution, full source-window coverage, refund/dispute checks and cross-account/charge deduplication. Keep Individual product-1 payments, self-service subscriptions and recognized revenue separate. Empty previously verified processor windows do not establish lifetime customers or actual Phase 1 success. Isolated tests do not write fake production payments; unclassified, missing or stale cohort evidence stays Unknown. Four hours is planning estimate only.",
+        "blocker_ids": [
+          "phase1:c2bac9de0c185fca86f1994c2be384d9",
+          "phase1:f1465b6489cd5c8f88a827e71d42a533",
+          "8c6dbe12d4525d4e919a7f2dea09ff11"
+        ],
+        "due_date": "2026-12-10",
+        "human_assignee": "vireoka.cto",
+        "next_action": "After the December 9 final manual admission review, verify the narrow paid-pilot attribution and organization proof on the existing processor source by December 10, using isolated tests and no charge or billing change. Link actual approved-customer live payment evidence only after it occurs.",
+        "owner_status": "role_account_capacity_unverified",
+        "plan_id": "phase1:2026-12-03:weddingos-liqmint-institutional",
+        "priority": 0,
+        "rev_tasks": [
+          "REV-09",
+          "REV-10",
+          "REV-13"
+        ],
+        "role": "CTO",
+        "source": "User instruction on 2026-11-29: proceed to the CEO step for WeddingOS and LiqMint Institutional and turn the agreed Phase 1 goals into prioritized tasks with owners, deadlines and readiness blockers in the existing dashboards. Source records: work/ceo-phase1/live-before.json; canonical execution.py and operating_plan.py; outputs/vireoka/liqmint-pilot-75-design.txt; outputs/vireoka/portfolio-payments-live-2026-11-29.txt. This is internal planning authorization only; preserve exact-action approvals and all prior evidence.",
+        "updated_at": "2026-11-29T12:56:50.001082+00:00",
+        "version": 1
+      }
+    },
+    {
+      "id": "e32d1633215b5b38b7162667797f9724",
+      "product_id": 2,
+      "title": "Confirm product identity and legal operating scope",
+      "status": "in_progress",
+      "acceptance": "Named operating entity and actual implemented activity; buyer and product identity confirmed. For financial products, qualified activity-specific US review; no automatic regulator approval.",
+      "dependencies": [
+        "4d0f3fcc248c5d0c8679d93040c3d770"
+      ],
+      "updated_at": "2026-11-29T12:56:50.001082+00:00",
+      "phase1_schedule": {
+        "acceptance": "Confirm the actual LiqMint Institutional contracting entity, named buyer/problem and explicitly bounded manual evidence-review activity. Preserve all financial-advice, execution, assurance and unsupported-software exclusions.",
+        "blocker_ids": [],
+        "due_date": "2026-12-03",
+        "human_assignee": "vireoka.ceo",
+        "next_action": "Lock one organization/workflow offer hypothesis and prepare the manual pilot admission and founder decision packet.",
+        "owner_status": "role_account_capacity_unverified",
+        "plan_id": "phase1:2026-12-03:weddingos-liqmint-institutional",
+        "priority": 0,
+        "rev_tasks": [
+          "REV-02",
+          "REV-03",
+          "REV-13"
+        ],
+        "role": "CEO",
+        "source": "User instruction on 2026-11-29: proceed to the CEO step for WeddingOS and LiqMint Institutional and turn the agreed Phase 1 goals into prioritized tasks with owners, deadlines and readiness blockers in the existing dashboards. Source records: work/ceo-phase1/live-before.json; canonical execution.py and operating_plan.py; outputs/vireoka/liqmint-pilot-75-design.txt; outputs/vireoka/portfolio-payments-live-2026-11-29.txt. This is internal planning authorization only; preserve exact-action approvals and all prior evidence.",
+        "updated_at": "2026-11-29T12:56:50.001082+00:00",
+        "version": 1
+      }
+    },
+    {
+      "id": "9611bbaf5a4b526a9f2d82439655f645",
+      "product_id": 2,
+      "title": "Review privacy, security and customer support boundaries",
+      "status": "blocked",
+      "acceptance": "Product-specific data inventory, retention/export/deletion, consent, terms, rights and support ownership; permissions and backup recovery evidence. Do not infer compliance from this checklist.",
+      "dependencies": [
+        "e32d1633215b5b38b7162667797f9724"
+      ],
+      "updated_at": "2026-11-29T12:56:50.001082+00:00",
+      "phase1_schedule": {
+        "acceptance": "Accept the manual pilot input-handling and terms boundary: authorized redacted source packet only, no wallet keys, account credentials, live execution or unsupported assurance. Name the qualified privacy/support owner and retain all unresolved software/data-control restrictions.",
+        "blocker_ids": [],
+        "due_date": "2026-12-07",
+        "human_assignee": "vireoka.coo",
+        "next_action": "Review the actual manual evidence packet and handling process for the admission task; record specific current blockers.",
+        "owner_status": "role_account_capacity_unverified",
+        "plan_id": "phase1:2026-12-03:weddingos-liqmint-institutional",
+        "priority": 0,
+        "rev_tasks": [
+          "REV-13"
+        ],
+        "role": "COO",
+        "source": "User instruction on 2026-11-29: proceed to the CEO step for WeddingOS and LiqMint Institutional and turn the agreed Phase 1 goals into prioritized tasks with owners, deadlines and readiness blockers in the existing dashboards. Source records: work/ceo-phase1/live-before.json; canonical execution.py and operating_plan.py; outputs/vireoka/liqmint-pilot-75-design.txt; outputs/vireoka/portfolio-payments-live-2026-11-29.txt. This is internal planning authorization only; preserve exact-action approvals and all prior evidence.",
+        "updated_at": "2026-11-29T12:56:50.001082+00:00",
+        "version": 1
+      }
+    },
+    {
+      "id": "8c6dbe12d4525d4e919a7f2dea09ff11",
+      "product_id": 2,
+      "title": "Reconcile revenue, supplier costs and investment allocations",
+      "status": "in_progress",
+      "acceptance": "Completed-period revenue/deferred revenue, processor settlements/refunds, supplier invoices, shared-cost allocation and founder estimates reconciled. Missing data stays missing; sweat equity is separate from operating costs.",
+      "dependencies": [
+        "4d0f3fcc248c5d0c8679d93040c3d770"
+      ],
+      "updated_at": "2026-11-29T12:56:50.001082+00:00",
+      "phase1_schedule": {
+        "acceptance": "Reconcile the manual Evidence Sprint customer-specific costs, fair overhead, fees/refunds and actual collection source. Preserve the historical internal model, provisional 75 percent margin constraint and owner-investment separation; assumptions remain labelled.",
+        "blocker_ids": [],
+        "due_date": "2026-12-07",
+        "human_assignee": "vireoka.cfo",
+        "next_action": "Update the manual-offer pre-quote cost gate and validate paid-pilot classification on the existing shared LiqMint processor reader.",
+        "owner_status": "role_account_capacity_unverified",
+        "plan_id": "phase1:2026-12-03:weddingos-liqmint-institutional",
+        "priority": 0,
+        "rev_tasks": [
+          "REV-07",
+          "REV-24"
+        ],
+        "role": "CFO",
+        "source": "User instruction on 2026-11-29: proceed to the CEO step for WeddingOS and LiqMint Institutional and turn the agreed Phase 1 goals into prioritized tasks with owners, deadlines and readiness blockers in the existing dashboards. Source records: work/ceo-phase1/live-before.json; canonical execution.py and operating_plan.py; outputs/vireoka/liqmint-pilot-75-design.txt; outputs/vireoka/portfolio-payments-live-2026-11-29.txt. This is internal planning authorization only; preserve exact-action approvals and all prior evidence.",
+        "updated_at": "2026-11-29T12:56:50.001082+00:00",
+        "version": 1
+      }
+    }
+  ],
+  "source_sha256": "4789fb26cc781685be506eff21ebb56c3fe47b76adad7f572d2eb54e31082994",
+  "controls": {
+    "email_disabled": true,
+    "financial_execution": false,
+    "customer_delivery_authorized": false,
+    "numeric_or_automated_assurance": false
+  }
+}
